@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Velours — Parfums de niche</title>
+  <meta name="description" content="Velours, parfums de niche : découvrez, filtrez et composez votre sillage.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,500;0,700;1,500&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="glow" aria-hidden="true"></div>
+
+  <!-- ============ HEADER / NAVIGATION ============ -->
+  <header class="header" id="header">
+    <a href="#top" class="logo">Velours</a>
+    <nav id="nav" class="nav" aria-label="Navigation principale">
+      <a href="#collection">Collection</a>
+      <a href="#vedettes">Vedettes</a>
+      <a href="#quiz">Quiz</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="cart-btn" id="cartOpen" aria-label="Ouvrir le panier">Panier <span id="cartCount">0</span></button>
+      <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero floral floral-blooms">
+      <div class="hero-text">
+        <h1>Un sillage qui entre<br>avant vous.</h1>
+        <p>Douze parfums de niche, composés en petits lots. Filtrez par famille, trouvez votre note, ou laissez le quiz choisir.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#collection">Voir la collection</a>
+          <a class="btn ghost" href="#quiz">Faire le quiz</a>
+        </div>
+      </div>
+      <div class="hero-art glass reveal" id="heroArt" aria-hidden="true"></div>
+    </section>
+
+    <!-- Bandeau défilant des notes -->
+    <div class="marquee" aria-hidden="true"><div class="track">
+      <span>Iris</span><span>Oud</span><span>Bergamote</span><span>Vanille</span><span>Santal</span><span>Jasmin</span><span>Vétiver</span><span>Ambre</span>
+      <span>Iris</span><span>Oud</span><span>Bergamote</span><span>Vanille</span><span>Santal</span><span>Jasmin</span><span>Vétiver</span><span>Ambre</span>
+    </div></div>
+
+    <!-- ============ VEDETTES (SLIDER) ============ -->
+    <section class="section" id="vedettes">
+      <div class="section-head reveal">
+        <h2>Les vedettes du moment</h2>
+        <div class="arrows">
+          <button class="icon-btn" id="prev" aria-label="Précédent">&lsaquo;</button>
+          <button class="icon-btn" id="next" aria-label="Suivant">&rsaquo;</button>
+        </div>
+      </div>
+      <div class="slider reveal" id="slider" tabindex="0" aria-label="Parfums vedettes"></div>
+    </section>
+
+    <!-- ============ COLLECTION ============ -->
+    <section class="section" id="collection">
+      <div class="section-head reveal"><h2>La collection</h2></div>
+      <form class="filters glass reveal" id="filters" role="search" onsubmit="return false">
+        <label class="field grow">Recherche
+          <input type="search" id="search" placeholder="Nom ou note : vanille, iris…">
+        </label>
+        <label class="field">Catégorie
+          <select id="fCat"><option value="">Toutes</option><option>Femme</option><option>Homme</option><option>Mixte</option></select>
+        </label>
+        <label class="field">Fragrance
+          <select id="fFam"><option value="">Toutes</option><option>Floral</option><option>Boisé</option><option>Frais</option><option>Oriental</option></select>
+        </label>
+        <label class="field">Prix max : <output id="priceOut">200</output> €
+          <input type="range" id="fPrice" min="60" max="200" step="10" value="200">
+        </label>
+        <button type="reset" class="btn ghost small" id="reset">Réinitialiser</button>
+      </form>
+      <p class="result-info" id="resultInfo" aria-live="polite"></p>
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <!-- ============ QUIZ ============ -->
+    <section class="section floral floral-photo" id="quiz">
+      <div class="quiz glass reveal">
+        <h2>Quel parfum vous ressemble ?</h2>
+        <div id="quizBody"></div>
+      </div>
+    </section>
+
+    <!-- ============ NEWSLETTER + CONTACT ============ -->
+    <section class="section two-col floral floral-blooms floral-low" id="contact">
+      <form class="glass form reveal" id="newsletterForm" novalidate>
+        <h2>La lettre Velours</h2>
+        <p>Nouveautés et éditions limitées, une fois par mois.</p>
+        <label class="field">Adresse e-mail
+          <input type="email" name="email" placeholder="vous@exemple.com">
+          <small class="error" aria-live="polite"></small>
+        </label>
+        <button class="btn" type="submit">S’abonner</button>
+        <p class="ok" aria-live="polite"></p>
+      </form>
+
+      <form class="glass form reveal" id="contactForm" novalidate>
+        <h2>Nous écrire</h2>
+        <label class="field">Nom
+          <input type="text" name="name" autocomplete="name">
+          <small class="error"></small>
+        </label>
+        <label class="field">E-mail
+          <input type="email" name="email" autocomplete="email">
+          <small class="error"></small>
+        </label>
+        <label class="field">Message
+          <textarea name="message" rows="4"></textarea>
+          <small class="error"></small>
+        </label>
+        <button class="btn" type="submit">Envoyer le message</button>
+        <p class="ok" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer"><span>© 2026 Velours</span><span>Parfums de niche, composés en petits lots.</span></footer>
+
+  <!-- ============ CART DRAWER ============ -->
+  <aside class="drawer glass" id="drawer" aria-label="Panier" aria-hidden="true">
+    <div class="drawer-head"><h2>Votre panier</h2><button class="icon-btn" id="cartClose" aria-label="Fermer le panier">&times;</button></div>
+    <div class="drawer-body" id="cartItems"></div>
+    <div class="drawer-foot">
+      <div class="total"><span>Total</span><strong id="cartTotal">0 €</strong></div>
+      <button class="btn" id="checkout">Commander</button>
+      <button class="link" id="clearCart">Vider le panier</button>
+    </div>
+  </aside>
+
+  <!-- ============ PRODUCT MODAL (GALLERY) ============ -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-box glass" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+      <button class="icon-btn modal-close" id="modalClose" aria-label="Fermer">&times;</button>
+      <div class="gallery">
+        <div class="gallery-main" id="gMain"></div>
+        <div class="gallery-dots" id="gDots"></div>
+      </div>
+      <div class="modal-info">
+        <h3 id="mTitle"></h3>
+        <p class="meta" id="mMeta"></p>
+        <p id="mNotes"></p>
+        <p class="price" id="mPrice"></p>
+        <button class="btn" id="mAdd">Ajouter au panier</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="overlay" id="overlay"></div>
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

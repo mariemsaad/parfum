@@ -1,0 +1,16 @@
+Déposez ici vos photos (JPG). Sans fichier local, le site utilise des photos Unsplash, puis le flacon SVG.
+
+Image d'accueil : velours.jpg
+
+Iris Nocturne : iris-nocturne.jpg (fiche produit : iris-nocturne-2.jpg, iris-nocturne-3.jpg)
+Cèdre Fumé : cedre-fume.jpg (fiche produit : cedre-fume-2.jpg, cedre-fume-3.jpg)
+Mer de Citron : mer-de-citron.jpg (fiche produit : mer-de-citron-2.jpg, mer-de-citron-3.jpg)
+Ambre Sauvage : ambre-sauvage.jpg (fiche produit : ambre-sauvage-2.jpg, ambre-sauvage-3.jpg)
+Pivoine Glacée : pivoine-glacee.jpg (fiche produit : pivoine-glacee-2.jpg, pivoine-glacee-3.jpg)
+Encre & Cuir : encre-cuir.jpg (fiche produit : encre-cuir-2.jpg, encre-cuir-3.jpg)
+Rosée Verte : rosee-verte.jpg (fiche produit : rosee-verte-2.jpg, rosee-verte-3.jpg)
+Santal Doré : santal-dore.jpg (fiche produit : santal-dore-2.jpg, santal-dore-3.jpg)
+Jasmin Minuit : jasmin-minuit.jpg (fiche produit : jasmin-minuit-2.jpg, jasmin-minuit-3.jpg)
+Oud Velours : oud-velours.jpg (fiche produit : oud-velours-2.jpg, oud-velours-3.jpg)
+Brise d’Agrumes : brise-d-agrumes.jpg (fiche produit : brise-d-agrumes-2.jpg, brise-d-agrumes-3.jpg)
+Forêt Humide : foret-humide.jpg (fiche produit : foret-humide-2.jpg, foret-humide-3.jpg)
